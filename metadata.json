@@ -1,0 +1,6 @@
+{
+  "name": "SumerGram",
+  "description": "SumerGram is an Arabic-first iOS Liquid Glass instant messenger and social platform with stories, stickers, voice notes, video media, animated collectible gifts, folders, and online sync.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

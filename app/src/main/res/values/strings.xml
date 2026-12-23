@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">SumerGram</string>
+    <string name="app_name_ar">سومرگرام</string>
+    <string name="tab_chats">المحادثات</string>
+    <string name="tab_contacts">جهات الاتصال</string>
+    <string name="tab_settings">الإعدادات</string>
+    <string name="tab_profile">الملف الشخصي</string>
+    <string name="auth_register">حساب جديد</string>
+    <string name="auth_login">تسجيل الدخول</string>
+    <string name="auth_full_name">الاسم الكامل</string>
+    <string name="auth_username">username</string>
+    <string name="auth_password">كلمة المرور</string>
+    <string name="auth_submit_register">إنشاء الحساب</string>
+    <string name="auth_submit_login">دخول</string>
+    <string name="auth_account_color">لون الحساب</string>
+    <string name="passcode_locked_title">سومرگرام مقفل</string>
+    <string name="passcode_locked_subtitle">أدخل رمز المرور المكوّن من 4 أرقام</string>
+    <string name="passcode_error">الرمز غير صحيح، حاول مجدداً</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_close">إغلاق</string>
+    <string name="action_search">بحث</string>
+    <string name="action_send">إرسال</string>
+    <string name="action_save">حفظ</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_delete">حذف</string>
+</resources>

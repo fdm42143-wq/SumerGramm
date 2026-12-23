@@ -1,0 +1,15 @@
+# Environment secrets (never commit real keys)
+.env
+local.properties
+
+# Android / Gradle build outputs
+.gradle/
+.kotlin/
+.build-outputs/
+build/
+app/build/
+*.apk
+*.aab
+*.keystore
+!debug.keystore.base64
+.DS_Store
